@@ -1,0 +1,61 @@
+<html>
+  <head>
+    <style>
+      body {
+        margin: 0;
+        font-family: sans-serif;
+      }
+
+      /* 1. Top Header */
+      .header {
+        background: #0074e4;
+        color: white;
+        padding: 10px 20px;
+        position: sticky;
+        top: 0;
+        z-index: 1000;
+      }
+
+      /* 2. Search Bar */
+      .search-bar {
+        background: #ffffff;
+        border-bottom: 1px solid #ccc;
+        padding: 10px 20px;
+        position: sticky;
+        top: 50px; /* Height of .header */
+        z-index: 900;
+      }
+
+      /* 3. Tabs */
+      .tabs {
+        background: #f7f7f7;
+        padding: 10px 20px;
+        position: sticky;
+        top: 100px; /* header + search-bar height */
+        z-index: 800;
+      }
+
+      /* Content */
+      .content {
+        height: 2000px;
+        padding: 20px;
+        background: #f9f9f9;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Top Header -->
+    <div class="header">Top Header</div>
+
+    <!-- Search Bar -->
+    <div class="search-bar">Search Bar</div>
+
+    <!-- Tabs -->
+    <div class="tabs">Overview | Rooms | Location</div>
+
+    <!-- Page Content -->
+    <div class="content">
+      <p>...Lots of content here...</p>
+    </div>
+  </body>
+</html>
